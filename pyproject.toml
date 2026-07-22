@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nft-fossils"
+version = "0.1.0"
+description = "Dig up NFT fossils: tokens that once sold for serious money and now go for a tiny fraction of that"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+nft-fossils = "nft_fossils.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["nft_fossils*"]
